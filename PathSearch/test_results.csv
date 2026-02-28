@@ -1,0 +1,73 @@
+test_file,method,status,goal,nodes,path
+test_01_assignment_example.txt,BFS,OK,4,13,1 4
+test_01_assignment_example.txt,DFS,OK,5,9,1 3 5
+test_01_assignment_example.txt,GBFS,OK,5,8,3 5
+test_01_assignment_example.txt,ASTAR,OK,4,10,1 4
+test_01_assignment_example.txt,DIJK,OK,4,9,1 4
+test_01_assignment_example.txt,IDA,OK,4,21,1 4
+test_02_simple_linear.txt,BFS,OK,4,4,2 3 4
+test_02_simple_linear.txt,DFS,OK,4,4,2 3 4
+test_02_simple_linear.txt,GBFS,OK,4,5,2 3 4
+test_02_simple_linear.txt,ASTAR,OK,4,5,2 3 4
+test_02_simple_linear.txt,DIJK,OK,4,4,2 3 4
+test_02_simple_linear.txt,IDA,OK,4,4,2 3 4
+test_03_no_solution.txt,BFS,NO_SOLUTION,-,-,No solution
+test_03_no_solution.txt,DFS,NO_SOLUTION,-,-,No solution
+test_03_no_solution.txt,GBFS,NO_SOLUTION,-,-,No solution
+test_03_no_solution.txt,ASTAR,NO_SOLUTION,-,-,No solution
+test_03_no_solution.txt,DIJK,NO_SOLUTION,-,-,No solution
+test_03_no_solution.txt,IDA,NO_SOLUTION,-,-,No solution
+test_04_origin_is_goal.txt,BFS,OK,1,1,
+test_04_origin_is_goal.txt,DFS,OK,1,1,
+test_04_origin_is_goal.txt,GBFS,OK,1,2,
+test_04_origin_is_goal.txt,ASTAR,OK,1,2,
+test_04_origin_is_goal.txt,DIJK,OK,1,1,
+test_04_origin_is_goal.txt,IDA,OK,1,1,
+test_05_single_destination.txt,BFS,OK,5,8,3 5
+test_05_single_destination.txt,DFS,OK,5,5,2 4 5
+test_05_single_destination.txt,GBFS,OK,5,6,3 5
+test_05_single_destination.txt,ASTAR,OK,5,8,3 4 5
+test_05_single_destination.txt,DIJK,OK,5,8,3 4 5
+test_05_single_destination.txt,IDA,OK,5,24,3 4 5
+test_06_many_destinations.txt,BFS,OK,2,3,2
+test_06_many_destinations.txt,DFS,OK,2,3,2
+test_06_many_destinations.txt,GBFS,OK,2,4,2
+test_06_many_destinations.txt,ASTAR,OK,2,4,2
+test_06_many_destinations.txt,DIJK,OK,2,3,2
+test_06_many_destinations.txt,IDA,OK,2,5,2
+test_07_all_directed.txt,BFS,OK,6,9,2 5 6
+test_07_all_directed.txt,DFS,OK,6,6,2 5 6
+test_07_all_directed.txt,GBFS,OK,6,7,2 4 6
+test_07_all_directed.txt,ASTAR,OK,6,9,3 4 6
+test_07_all_directed.txt,DIJK,OK,6,9,3 4 6
+test_07_all_directed.txt,IDA,OK,6,20,3 4 6
+test_08_diamond_unequal_costs.txt,BFS,OK,4,5,2 4
+test_08_diamond_unequal_costs.txt,DFS,OK,4,4,2 4
+test_08_diamond_unequal_costs.txt,GBFS,OK,4,5,2 4
+test_08_diamond_unequal_costs.txt,ASTAR,OK,4,5,2 4
+test_08_diamond_unequal_costs.txt,DIJK,OK,4,4,2 4
+test_08_diamond_unequal_costs.txt,IDA,OK,4,4,2 4
+test_09_cycle_heavy.txt,BFS,OK,5,14,3 5
+test_09_cycle_heavy.txt,DFS,OK,5,11,2 4 3 5
+test_09_cycle_heavy.txt,GBFS,OK,5,7,3 5
+test_09_cycle_heavy.txt,ASTAR,OK,5,12,3 5
+test_09_cycle_heavy.txt,DIJK,OK,5,14,3 5
+test_09_cycle_heavy.txt,IDA,OK,5,35,3 4 5
+test_10_large_graph.txt,BFS,OK,12,40,2 5 7 10 12
+test_10_large_graph.txt,DFS,OK,12,9,2 5 7 10 12
+test_10_large_graph.txt,GBFS,OK,12,12,3 5 8 10 12
+test_10_large_graph.txt,ASTAR,OK,12,25,3 5 8 10 12
+test_10_large_graph.txt,DIJK,OK,12,18,3 5 8 10 12
+test_10_large_graph.txt,IDA,OK,12,155,3 5 7 10 12
+test_11_star_topology.txt,BFS,OK,3,9,1 3
+test_11_star_topology.txt,DFS,OK,3,9,1 3
+test_11_star_topology.txt,GBFS,OK,3,9,1 3
+test_11_star_topology.txt,ASTAR,OK,3,9,1 3
+test_11_star_topology.txt,DIJK,OK,3,12,1 3
+test_11_star_topology.txt,IDA,OK,3,16,1 3
+test_12_bidirectional_only.txt,BFS,OK,6,19,4 6
+test_12_bidirectional_only.txt,DFS,OK,6,15,2 3 5 4 6
+test_12_bidirectional_only.txt,GBFS,OK,6,7,4 6
+test_12_bidirectional_only.txt,ASTAR,OK,6,10,4 6
+test_12_bidirectional_only.txt,DIJK,OK,6,15,4 6
+test_12_bidirectional_only.txt,IDA,OK,6,24,4 6
